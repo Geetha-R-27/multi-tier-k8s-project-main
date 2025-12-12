@@ -45,3 +45,7 @@ minikube service frontend -n multi-tier
 ## Notes
 - The manifests use a static PersistentVolume for MySQL suitable for minikube (hostPath /data/mysql). Create the folder or edit the PV path if needed.
 - For kind, the scripts build Docker images and load them into the kind cluster.
+  
+- output:
+  - <img width="591" height="213" alt="Screenshot 2025-12-12 151751" src="https://github.com/user-attachments/assets/3624ff8c-7afc-4d38-8831-b58589317345" />
+
